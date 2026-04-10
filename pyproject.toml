@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entro-quantum"
+version = "1.0.0"
+description = "ENTRO-QUANTUM: Entropic Collapse in Probabilistic State Spaces of Artificial Intelligence"
+authors = [
+    {name = "Samir Baladi", email = "gitdeeper@gmail.com"},
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: System :: Distributed Computing",
+]
+
+[project.urls]
+"Homepage" = "https://entro-quantum.netlify.app"
+"GitHub" = "https://github.com/gitdeeper10/ENTRO-QUANTUM"
+"GitLab" = "https://gitlab.com/gitdeeper10/ENTRO-QUANTUM"
+"Bitbucket" = "https://bitbucket.org/gitdeeper-10/entro-quantum"
+"Codeberg" = "https://codeberg.org/gitdeeper10/entro-quantum"
+"DOI" = "https://doi.org/10.5281/zenodo.19478805"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["entro_quantum*"]

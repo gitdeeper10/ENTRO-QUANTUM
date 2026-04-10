@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use ENTRO-QUANTUM in your research, please cite it as follows:"
+title: "ENTRO-QUANTUM: Entropic Collapse in Probabilistic State Spaces of Artificial Intelligence"
+authors:
+  - family-names: "Baladi"
+    given-names: "Samir"
+    orcid: "https://orcid.org/0009-0003-8903-0029"
+    affiliation: "Ronin Institute / Rite of Renaissance"
+date-released: 2026-04-09
+version: 1.0.0
+doi: 10.5281/zenodo.19478805
+license: MIT
+repository-code: "https://github.com/gitdeeper10/ENTRO-QUANTUM"
+url: "https://entro-quantum.netlify.app"
+keywords:
+  - entropy
+  - quantum-inspired
+  - wavefunction
+  - uncertainty-principle
+  - entanglement
+  - quantum-jump
+  - silent-observer
+  - artificial-intelligence
+  - probabilistic-systems
+abstract: "ENTRO-QUANTUM (E-LAB-07) extends the EntropyLab architecture from classical deterministic entropy control to quantum-inspired probabilistic entropy mechanics. It introduces the Entropic Wavefunction Ψ-W(s,t), a complex-valued probability amplitude over stability states that collapses to a classical scalar only at inference time. The framework derives an Entropic Uncertainty Principle bounding monitoring precision and disturbance, formalizes Informational Entanglement as a non-local correlation tensor between distributed nodes, develops the Quantum Jump Operator for modeling discontinuous entropy transitions, and proposes the Silent Observer Protocol for minimally invasive system monitoring. Built upon ENTRO-NET (E-LAB-06), this work establishes formal continuity across the EntropyLab program from E-LAB-01 through E-LAB-07."
+references:
+  - authors:
+      - Samir Baladi
+    title: "ENTROPIA: Statistical Dynamics of Information Dissipation"
+    year: 2026
+    doi: 10.5281/zenodo.19416737
+  - authors:
+      - Samir Baladi
+    title: "ENTRO-AI: Entropy-Resistant Inference Architecture"
+    year: 2026
+    doi: 10.5281/zenodo.19284086
+  - authors:
+      - Samir Baladi
+    title: "ENTRO-CORE: Self-Regulated Intelligence"
+    year: 2026
+    doi: 10.5281/zenodo.19431029
+  - authors:
+      - Samir Baladi
+    title: "ENTRO-ENGINE: Entropy Flow Regulator"
+    year: 2026
+    doi: 10.5281/zenodo.19441032
+  - authors:
+      - Samir Baladi
+    title: "ENTRO-EVO: Adaptive Entropy Weighting for Self-Calibrating Intelligence Systems"
+    year: 2026
+    doi: 10.5281/zenodo.19464489
+  - authors:
+      - Samir Baladi
+    title: "ENTRO-NET: Distributed Entropy Synchronization Protocols for Collective Neural Networks"
+    year: 2026
+    doi: 10.5281/zenodo.19474217

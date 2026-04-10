@@ -1,0 +1,11 @@
+
+ENTRO-QUANTUM (E-LAB-07) Core Requirements
+
+Pure Python - no mandatory external dependencies
+
+Complex numbers use Python's built-in cmath
+
+No external dependencies required
+
+For development only (see requirements-dev.txt)
+

@@ -1,0 +1,67 @@
+# Git
+.git/
+.gitignore
+.gitlab-ci.yml
+.gitattributes
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Development
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# Logs and results
+*.log
+results/
+*.json
+*.npz
+
+# CI/CD
+.gitlab-ci.yml
+.pre-commit-config.yaml
+.readthedocs.yaml
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Other
+Makefile
+Netlify/
+tests/
+examples/
+scripts/
+*.txt
+!requirements.txt
